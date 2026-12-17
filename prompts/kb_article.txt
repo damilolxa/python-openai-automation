@@ -1,0 +1,6 @@
+Write a short knowledge base article that a non-technical employee could follow on their own for this issue:
+
+{input}
+
+Use these headings: Problem, Before you start, Steps, If that didn't work.
+Keep the steps numbered and under 8 steps. No jargon.

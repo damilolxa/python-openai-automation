@@ -1,0 +1,9 @@
+Here is an IT support ticket from a user:
+
+"""{input}"""
+
+Reply in exactly this format:
+Category: <Hardware, Software, Network, Access, or Other>
+Priority: <Low, Medium, or High>
+Summary: <one sentence>
+First step: <the first thing a help desk tech should try>

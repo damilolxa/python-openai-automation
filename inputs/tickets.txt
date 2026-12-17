@@ -1,0 +1,7 @@
+# Sample help desk tickets, one per line
+My laptop won't connect to the office Wi-Fi but my phone does.
+I got locked out of my account after changing my password yesterday.
+Outlook keeps asking for my password every few minutes.
+The printer on the 2nd floor says it's offline for everyone.
+I need access to the shared Finance drive for my new role.
+My screen goes black for a second every time I plug in the charger.
